@@ -35,7 +35,7 @@
     "springboot",
     "microservices",
     "sql",
-    "oracle",
+    "gemfire",
     "postgresql",
     "azure",
     "docker",
@@ -49,9 +49,9 @@
     "spring ai",
     "ollama",
     "llm",
-    "denodo",
-    "kafka",
-    "rabbitmq"
+    "tools",
+    "mcp",
+    "rag"
   ],
   "good_titles": [
     "java developer",
